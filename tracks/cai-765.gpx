@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Antigravity Outdoor Platform" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Sentiero CAI 765: Pradimezzo - Bivacco Bedin</name>
+    <desc>Traccia GPX per l'escursione da Pradimezzo al Bivacco Margherita Bedin sulle Pale di San Lucano (Dolomiti).</desc>
+    <author>
+      <name>CAI Feltre / Antigravity Alpine Platform</name>
+    </author>
+    <time>2026-06-28T12:00:00Z</time>
+  </metadata>
+  <trk>
+    <name>Sentiero CAI 765 - Bivacco Bedin</name>
+    <desc>Salita classica ed impegnativa da Pradimezzo (Cencenighe Agordino) al Bivacco Bedin sul Prà della Chiesa.</desc>
+    <type>Trekking</type>
+    <trkseg>
+      <trkpt lat="46.2847" lon="11.9863"><ele>873</ele><time>2026-06-28T12:00:00Z</time></trkpt>
+      <trkpt lat="46.2882" lon="11.9890"><ele>1120</ele><time>2026-06-28T12:30:00Z</time></trkpt>
+      <trkpt lat="46.2915" lon="11.9902"><ele>1450</ele><time>2026-06-28T13:15:00Z</time></trkpt>
+      <trkpt lat="46.2938" lon="11.9915"><ele>1810</ele><time>2026-06-28T14:15:00Z</time></trkpt>
+      <trkpt lat="46.2965" lon="11.9918"><ele>2150</ele><time>2026-06-28T15:15:00Z</time></trkpt>
+      <trkpt lat="46.2971" lon="11.9921"><ele>2210</ele><time>2026-06-28T15:30:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

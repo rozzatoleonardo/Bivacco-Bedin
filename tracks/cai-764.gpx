@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Antigravity Outdoor Platform" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Sentiero CAI 764: Col di Pra - Forcella di Miel - Bivacco Bedin</name>
+    <desc>Traccia GPX per l'escursione traversata da Col di Pra / Valle di San Lucano al Bivacco Bedin.</desc>
+    <author>
+      <name>CAI Feltre / Antigravity Alpine Platform</name>
+    </author>
+    <time>2026-06-28T12:00:00Z</time>
+  </metadata>
+  <trk>
+    <name>Sentiero CAI 764 - Bivacco Bedin</name>
+    <desc>Traversata per la Val di Piero e Forcella di Miel fino al Bivacco Margherita Bedin.</desc>
+    <type>Trekking</type>
+    <trkseg>
+      <trkpt lat="46.2690" lon="11.9680"><ele>843</ele><time>2026-06-28T12:00:00Z</time></trkpt>
+      <trkpt lat="46.2730" lon="11.9720"><ele>1150</ele><time>2026-06-28T12:45:00Z</time></trkpt>
+      <trkpt lat="46.2780" lon="11.9750"><ele>1520</ele><time>2026-06-28T13:45:00Z</time></trkpt>
+      <trkpt lat="46.2840" lon="11.9780"><ele>1880</ele><time>2026-06-28T14:45:00Z</time></trkpt>
+      <trkpt lat="46.2885" lon="11.9820"><ele>2225</ele><time>2026-06-28T15:45:00Z</time></trkpt>
+      <trkpt lat="46.2971" lon="11.9921"><ele>2210</ele><time>2026-06-28T16:15:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
